@@ -13395,3 +13395,8 @@
 [2026-11-28T18:07:20.233254] cg_ai_questions: スレ取得失敗
 [2026-11-28T18:07:40.275722] liveuranus_nanj: HTTPSConnectionPool(host='r.jina.ai', port=443): Read timed out. (read timeout=20)
 [2026-11-28T18:07:48.078480] jisaku_rtx: スレ取得失敗
+[2026-11-29T00:16:47.173071] cg_grok: スレ取得失敗
+[2026-11-29T00:16:54.985465] cg_comfyui: スレ取得失敗
+[2026-11-29T00:16:55.247782] cg_ai_questions: スレ取得失敗
+[2026-11-29T00:17:02.126392] liveuranus_nanj: スレ取得失敗
+[2026-11-29T00:17:08.373697] jisaku_rtx: スレ取得失敗
