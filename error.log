@@ -13460,3 +13460,8 @@
 [2026-12-05T06:53:42.568817] cg_ai_questions: スレ取得失敗
 [2026-12-05T06:53:50.851633] liveuranus_nanj: スレ取得失敗
 [2026-12-05T06:54:01.957511] jisaku_rtx: スレ取得失敗
+[2026-12-05T16:12:49.656357] cg_grok: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://mevius.5ch.net/cg/
+[2026-12-05T16:12:49.727768] cg_comfyui: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://mevius.5ch.net/cg/
+[2026-12-05T16:12:49.809994] cg_ai_questions: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://mevius.5ch.net/cg/
+[2026-12-05T16:12:49.906431] liveuranus_nanj: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://fate.5ch.net/liveuranus/
+[2026-12-05T16:12:49.984990] jisaku_rtx: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://egg.5ch.net/jisaku/
